@@ -1,1 +1,1 @@
-# Evara--E-commerce-app
+# Evara--Ecommerce-app
